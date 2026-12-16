@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ServerWatch</title>
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        h1 {
+            color: #38bdf8;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 700px;
+            margin: 30px auto;
+        }
+
+        .status {
+            color: #4ade80;
+        }
+
+        a {
+            color: #38bdf8;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>ServerWatch</h1>
+    <p>Python System Monitoring Dashboard</p>
+
+    <div class="card">
+        <h2>Application Initialized</h2>
+        <p class="status">● Server Online</p>
+        <p>Version: {{ version }}</p>
+        <a href="/health">Check API Health</a>
+    </div>
+
+    <p>Developed by Dhilip C</p>
+    <p>Elevate Labs | DevOps Internship Task 4</p>
+
+</body>
+</html>
